@@ -14,6 +14,8 @@ from app.services.notion import NotionClient
 from app.workers.approval_poller import ApprovalPoller
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(_: FastAPI) -> AsyncIterator[None]:
     """Prepare local storage before serving requests."""
